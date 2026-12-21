@@ -3,7 +3,7 @@
 <input name="e" type="email" placeholder="Your email" aria-label="Your email" required>
 <input name="p" placeholder="Phone or WhatsApp number" aria-label="Phone or WhatsApp number">
 <input name="u" placeholder="Your website" aria-label="Your website">
-<select name="s" aria-label="Service"><option>Free SEO Audit</option>{% assign list = site.pages | where: "layout", "service" | sort: "order" %}{% for s in list %}<option{% if page.name_key == s.name %} selected{% endif %}>{{ s.name | escape }}</option>{% endfor %}</select>
+<select name="s" aria-label="Service"><option>Free SEO Audit</option>{% assign list = site.pages | where: "layout", "service" | sort: "order" %}{% for s in list %}<option{% if page.name_key == s.name_key %} selected{% endif %}>{{ s.name_key | escape }}</option>{% endfor %}</select>
 <textarea name="m" rows="4" placeholder="Your message" aria-label="Your message"></textarea>
 <div class="btns"><button class="btn glow" type="submit" value="wa">Send on WhatsApp</button><button class="btn o" type="submit" value="mail">Send by Email</button></div>
 <small>Your WhatsApp or email app opens with the message ready. Press send there to deliver it.</small>
