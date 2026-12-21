@@ -21,11 +21,11 @@
 <nav aria-label="Main"><div class="w"><a class="logo" href="/">Shamima<i>.</i></a>
 <button class="burger" aria-label="Menu" aria-expanded="false">&#9776;</button>
 <ul class="menu"><li><a href="/">Home</a></li>
-<li class="drop"><button aria-expanded="false">Services &#9662;</button><ul>{% for s in svcs %}<li><a href="{{ s.url }}">{{ s.name | escape }}</a></li>{% endfor %}</ul></li>
+<li class="drop"><button aria-expanded="false">Services &#9662;</button><ul>{% for s in svcs %}<li><a href="{{ s.url }}">{{ s.name_key | escape }}</a></li>{% endfor %}</ul></li>
 <li><a href="/portfolio.html">Portfolio</a></li><li><a href="/#about">About</a></li><li><a href="/#faq">FAQ</a></li><li><a href="/contact.html">Contact</a></li></ul>
 <a class="btn glow" href="/contact.html">Free SEO Audit</a></div></nav>
 <main>{{ content }}</main>
-<footer><p>{% for s in svcs %}<a href="{{ s.url }}">{{ s.name | escape }}</a> {% endfor %}</p><p>&copy; 2026 Shamima Sultana &middot; SEO &amp; Digital Marketing Expert</p></footer>
+<footer><p>{% for s in svcs %}<a href="{{ s.url }}">{{ s.name_key | escape }}</a> {% endfor %}</p><p>&copy; 2026 Shamima Sultana &middot; SEO &amp; Digital Marketing Expert</p></footer>
 <a class="wa" href="https://wa.me/8801776488534?text=Hi%20Shamima%2C%20I%20would%20like%20a%20free%20SEO%20audit.">&#128172; WhatsApp</a>
 <script src="/assets/main.js"></script>
 </body>
